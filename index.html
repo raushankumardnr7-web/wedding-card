@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="icon" href="❤️">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Divya❤️Rajendra | Wedding Invitation</title>
+    <link rel="stylesheet" href="style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="petals"></div>
+
+    <nav>
+        <div class="logo">Wedding</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#couple">Couple</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#venue">Venue</a></li>
+            <li><a href="#rsvp">RSVP</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-box">
+            <h1>Divya Gupta<span>❤️</span>Rajendra Gupta </h1>
+            <p>We invite you to celebrate our wedding</p>
+            <h2>27 April 2026</h2><br>
+            <button onclick="scrollToSection('events')" class="button1">Open Invitation</button>
+        </div>
+    </section>
+
+    <section id="couple" class="section">
+        <h2>The Couple</h2>
+        <div id="images1" class="gallery">
+            <img src="https://t3.ftcdn.net/jpg/03/78/27/32/240_F_378273263_yXGDyErgWvhx0X6PRSMnnZG2xrUJT1cI.jpg" alt="couple images">
+        </div>
+        <br><br>
+        <p class="p1">
+            With the blessings of our beloved families, we are delighted to begin a beautiful new journey of love,
+            trust,
+            and togetherness. We warmly invite you to join us as we celebrate the sacred bond of marriage and the start
+            of
+            our forever. Your presence and blessings will make this occasion even more special and memorable.
+        </p>
+    </section>
+
+    <section id="events" class="section">
+        <h2>Wedding Events</h2>
+
+        <div class="timeline">
+            <div class="event">20 April – Tilak Ceremony</div>
+            <div class="event">24 April – Haldi Ceremony</div>
+            <div class="event">26 April – mehndi Ceremony </div>
+            <div class="event">27 April – Barat & Wedding</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Countdown to Wedding</h2>
+        <div id="countdown"></div>
+    </section>
+
+    <section id="gallery" class="section">
+        <h2>Memories</h2>
+        <div class="gallery">
+            <img src="https://t3.ftcdn.net/jpg/08/72/97/50/240_F_872975006_z445ucUGjPsbdIxtGnjGriW0Pk54oF1Q.jpg" alt="img1">
+            <img src="https://t4.ftcdn.net/jpg/19/73/97/39/240_F_1973973920_fd6voTJsGTTh0H8ArCkXfJCmC9PldwBs.jpg" alt="img2">
+        </div>
+    </section>
+
+    <section id="venue" class="section">
+        <h2>Venue</h2>
+        <p class="add">Moon Light Palace Dinara Rohtas Bihar</p>
+        <br>
+        <div class="venue-box">
+            With immense joy and happiness, we invite you to grace our wedding celebration with your presence. Your
+            blessings and warm wishes will make this auspicious occasion truly special and unforgettable for us and our
+            families.❤️
+        </div>
+    </section>
+
+    <section id="rsvp" class="section">
+        <h2>RSVP</h2>
+        <form>
+            <input type="text" class="but" placeholder="Your Name" required>
+            <input type="number" class="but" placeholder="Guests" required>
+            <button type="submit" class="but">Confirm Attendance</button>
+        </form>
+    </section>
+
+    <button class="music-btn" onclick="toggleMusic()">🎵</button>
+    <audio id="bgMusic" loop>
+        <source src="Christina_Perri_-_A_Thousand_Years_CeeNaija (mp3cut.net)123.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
